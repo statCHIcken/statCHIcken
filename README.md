@@ -1,5 +1,5 @@
 ## Hi there , Welcome to my Github Profile 👋
- My name is Tanmay Mahajan. I am currently pursuing BS-MS from ###Indian Institute of Science Education and Research Mohali.
+ My name is Tanmay Mahajan. I am currently pursuing BS-MS from **Indian Institute of Science Education and Research Mohali**.
 
 <!--
 statCHIcken/statCHIcken** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
